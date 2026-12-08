@@ -1,5 +1,5 @@
 /* ==========================================================================
-  LISTA DE TEMAS · v6  (requiere variables_v8.css)
+  LISTA DE TEMAS · v7  (requiere variables_v11.css)
 
   Cada .posts es un solo bloque: borde exterior, cabecera y filas separadas por
   bordes. Sin gaps entre contenedores. Cada fila es una rejilla de zonas:
@@ -699,17 +699,15 @@
         &:is(:hover, :focus-visible) { background-size: 100% 100%; }
     }
 
-    /* Dejar de supervisar: acción destructiva, en rojo (--grupo3) */
+    /* Dejar de supervisar: acción destructiva, barrido de relleno rojo (fx-chip con --grupo3) */
     & .form-buttons > input[type="submit"] {
         background-color: transparent;
         background-image: linear-gradient(var(--grupo3), var(--grupo3));
         background-repeat: no-repeat;
-        background-position: 0 100%;
-        background-size: 100% 0;
+        background-position: 0 0;
+        background-size: 0 100%;
         box-shadow: none;
-        transition:
-            background-size var(--duration-base) var(--ease-out),
-            color var(--duration-base) var(--ease-out);
+        transition: background-size var(--duration-base) var(--ease-out);
 
         &:is(:hover, :focus-visible) { background-size: 100% 100%; }
     }
