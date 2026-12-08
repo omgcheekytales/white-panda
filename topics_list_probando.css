@@ -527,7 +527,7 @@
         margin: 0;
         padding: 0;
         background: none;
-        border: var(--hairline) solid var(--group-50);
+        border: var(--border);
         border-radius: 50%;
         transition: border-color var(--duration-base) var(--ease-out);
 
@@ -535,12 +535,15 @@
 
         &::after {
             content: '';
-            width: calc(var(--space-1) - 2px);
-            height: calc(var(--space-1) - 2px);
+            width: calc(var(--space-2) - 4px);
+            height: calc(var(--space-2) - 4px);
             border-radius: 50%;
             background-color: var(--group);
             scale: 0;
             transition: scale var(--duration-fast) var(--ease-out);
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
         }
     }
 
